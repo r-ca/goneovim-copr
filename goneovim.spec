@@ -1,4 +1,4 @@
-%global version 0.6.16
+%global version 0.6.17
 %global debug_package ${nil}
 
 Name:                   goneovim
