@@ -9,7 +9,7 @@ Summary:                A GUI frontend for Neovim written in Go
 License:                MIT
 URL:                    https://github.com/akiyosi/goneovim
 
-Source0:                https://github.com/akiyosi/goneovim/releases/download/v%{version}/goneovim-v%{version}-linux.tar.bz2
+Source0:                https://github.com/akiyosi/goneovim/releases/download/v%{version}/goneovim-v%{version}-linux-x86_64.tar.bz2
 Source1:                https://raw.githubusercontent.com/akiyosi/goneovim/v%{version}/LICENSE
 Source2:                https://raw.githubusercontent.com/akiyosi/goneovim/v%{version}/cmd/goneovim/goneovim.svg
 
