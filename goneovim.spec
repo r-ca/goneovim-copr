@@ -3,7 +3,7 @@
 
 Name:                   goneovim
 Version:                %{version}
-Release:                8%{?dist}
+Release:                2%{?dist}
 Summary:                A GUI frontend for Neovim written in Go
 
 License:                MIT
@@ -25,7 +25,7 @@ It provides features like smooth pixel scroll, animated cursor,
 ligatures, and workspace management for multiple nvim instances.
 
 %prep
-%setup -q -n goneovim-v%{version}-linux
+%setup -q -n goneovim-v%{version}-linux-x86_64
 cp %{SOURCE1} .
 cp %{SOURCE2} .
 
@@ -62,6 +62,10 @@ install -Dm644 goneovim.svg %{buildroot}%{_datadir}/icons/hicolor/scalable/apps/
 %{_datadir}/icons/hicolor/scalable/apps/goneovim.svg
 
 %changelog
+* Wed May 27 2026 r-ca <_@r0m.me> - 0.6.17-2
+- Bump version
+- Fix source archive naming pattern
+- 0.6.17-1 was skipped due to a mistake
 * Thu Jan 22 2026 r-ca <_@r0m.me> - 0.6.16-8
 - Improve spec file
 * Thu Jan 22 2026 r-ca <_@r0m.me> - 0.6.16-7
